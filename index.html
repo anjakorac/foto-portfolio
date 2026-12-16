@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Foto Portfolio | Kadrovi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <span class="badge">Galerija • Modal pregled</span>
+      <h1>Vizuelni portfolio — Kadrovi</h1>
+      <p>Pregled fotografskih serija sa filterom po temi i detaljnim prikazom svakog kadra.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="filters" id="photo-filters">
+      <button type="button" class="filter-btn active" data-topic="all">Sve</button>
+      <button type="button" class="filter-btn" data-topic="priroda">Priroda</button>
+      <button type="button" class="filter-btn" data-topic="grad">Grad</button>
+      <button type="button" class="filter-btn" data-topic="arhitektura">Arhitektura</button>
+    </div>
+
+    <section class="gallery" id="gallery"></section>
+  </main>
+
+  <div class="modal-backdrop hidden" id="modal">
+    <div class="modal-card">
+      <button type="button" class="close-btn" id="close-modal" aria-label="Zatvori">✕</button>
+      <span id="modal-topic" class="topic-tag"></span>
+      <h2 id="modal-title"></h2>
+      <p id="modal-meta" class="meta-line"></p>
+      <p id="modal-desc" class="desc-line"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
